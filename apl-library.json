@@ -1,0 +1,20 @@
+{
+  "name": "cube_dbt",
+  "package": "cube_dbt",
+  "version": "1.0.0",
+  "title": "مكتبة cube_dbt — مكتبة cube_dbt للغة APL للغة APL",
+  "description": "مكتبة cube_dbt للغة APL. كلمات عربية للغة APL تلف حزمة cube_dbt.",
+  "entry": "cube_dbt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cube_dbt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cube_dbt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cube_dbt"
+}
