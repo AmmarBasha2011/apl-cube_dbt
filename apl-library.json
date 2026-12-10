@@ -3,7 +3,7 @@
  "package": "cube_dbt",
  "version": "1.0.0",
  "title": "مكتبة cube_dbt للغة APL",
- "description": "مكتبة cube_dbt للغة APL. كلمات عربية للغة APL تلف حزمة cube_dbt.",
+ "description": "دمج dbt مع Cube بأسماء عربية: قراءة الموديلات وتصفيتها.",
  "entry": "cube_dbt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
